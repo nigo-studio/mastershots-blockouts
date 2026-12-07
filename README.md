@@ -23,6 +23,21 @@ Blender blockouts from our Japanese cinematography tutorial series on YouTube (o
 | `knockdown_cameras.blend` | The two mannequins' motion and both production cameras. CAM_U1 = with the technique (85mm, over the attacker's right shoulder at eye level; drops straight down to 0.35 m at 3.6–4.4 s). CAM_U2 = without it (35mm, locked-off side view) |
 | `knockdown_witness_*` | Witness views (side / top) showing the production camera body, lens and frustum |
 
+## EP02 モーションを合わせる / Matching the Motion — `EP02_matching_motion/`
+
+もみ合って動く2人の横・顔の高さで、カメラも一緒に動く撮り方。高さ・距離を変えず、パンしない。人形2体（OKABE＝押す側・JIN＝押される側。人形の名前は EP01 のまま）、24fps・168コマ（7秒）。押す向きは西（画面の左）。
+
+| ファイル | 中身 |
+|---|---|
+| `matching_motion_cameras.blend` | 人形の動きと本番のカメラ2台。**CAM_U1＝技法あり**（50mm・2人の南 2.0m・顔の高さ 1.6m。3.8秒まで2人と同じだけ横へ動き、向きは変えない。小さな手ぶれ入り。壁で止まってから右へ少し振りつつ押される側の顔へ 0.6m 寄る）／**CAM_U2＝技法なし**（28mm・南へ 5.0m・高さ 1.4m に据え置き、三脚のパンで2人の真ん中を追う） |
+| `matching_motion_witness_side_u1.blend` / `_u2` | 斜め上から引いて見る版。本番カメラの箱・レンズ・写る範囲（四角錐）つき。U1 は地面のレール（0〜3.4秒の道筋）と、カメラと一緒に動く高さの柱（1.6m）つき |
+| `matching_motion_witness_top_u1.blend` / `_u2` | 真上から見る版（北＝壁が上） |
+
+| File | Contents |
+|---|---|
+| `matching_motion_cameras.blend` | The two mannequins' motion and both production cameras. CAM_U1 = with the technique (50mm, 2.0 m beside them at face height 1.6 m; tracks sideways with them until 3.8 s without panning, with a little handheld shake, then pushes in 0.6 m on the pushed one's face after they hit the wall). CAM_U2 = without it (28mm, locked off 5.0 m back at 1.4 m, panning on a tripod to keep both centred) |
+| `matching_motion_witness_*` | Witness views (side / top) showing the production camera body, lens and frustum |
+
 ## 使い方 / How to use
 
 1. **Blender 5.2 以降**で開く（5.2 で保存。古い版では開けないことがあります）/ Open in Blender 5.2 or later
